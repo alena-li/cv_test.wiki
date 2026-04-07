@@ -1,0 +1,48 @@
+# Welcome to CV Onboarding!
+***
+
+## What does the computer vision team do?
+(after ROS tutorial):
+Extracting Images from rosbags:
+What is a rosbag?
+Subscribes to ros topic (camera) and stores data
+In ros, nodes perform actions such as reading sensor data and exchange messages to each other through ros topics. 
+One topic we use a lot is /camera/image_raw which is a topic that publishes raw images from our camera
+Ros bags record and store messages that are transmitted over ros topics
+
+How to actually run it/commands
+(UMA cheatsheet)
+Commands: (ACTUALLY IN ORDER) 
+
+Each command runs in a new terminal tab (make sure to uma_attach in each one and navigate to the correct directory) 
+
+(Create a directory in UMA for bags and one for saved images: in UMA, mkdir UMABAGS, mkdir throttled_images)
+
+ros2 bag play file_name --loop
+For Mac: ros2 run foxglove_bridge foxglove_bridge
+Then open foxglove
+Top left corner foxglove logo select “open connection”, then open 
+For rviz users: rviz
+ros2 topic list (look for /camera/image_raw)
+ros2 run topic_tools throttle messages input_topic num_seconds output_topic
+Input_topic is camera/image_raw
+num_seconds is messages per second
+Output_topic is a new topic you create, any name eg camera/throttled_images
+ros2 run image_view image_saver --ros-args -r image:=topic
+saving each image 	(there’s a lot!)
+Make sure to cd into UMA and make a directory and cd to save images
+Using Roboflow:
+What is Roboflow?
+We store our dataset of images on Roboflow. 
+This is where we annotate and store our images
+Using the thousands of labeled images to train our model
+How to label:
+After extracting images from the rosbags, upload to roboflow and label them by drawing bounding boxes around each object (green buoy, red tall buoy, triangle poster, dock, etc.). For the posters, only put bounding boxes around the poster, not the entire boat.
+
+Watch the video below to see a demo of uploading images to Roboflow and labeling.
+
+[Roboflow_Labeling.mov](https://drive.google.com/file/d/1axn7RjZcRG1POotJBnYFJs519cUrzY2w/view?usp=sharing)
+
+
+Train the model:
+[onboarding.ipynb](https://colab.research.google.com/drive/1JPA7GzkIulaGe0azZQx-_84DtW8sZ4DG?usp=sharing#scrollTo=flMFh2TkX_5K)
