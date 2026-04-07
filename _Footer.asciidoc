@@ -1,7 +1,7 @@
 # Welcome to CV Onboarding!
 ***
-
 ## What does the computer vision team do?
+
 (after ROS tutorial):
 Extracting Images from rosbags:
 What is a rosbag?
