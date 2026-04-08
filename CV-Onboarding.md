@@ -56,15 +56,20 @@ Ros bags record and store messages that are transmitted over ros topics.
    * Input_topic is camera/image_raw
    * num_seconds is messages per second
    * Output_topic is a new topic you create, any name eg camera/throttled_images
-5. `ros2 run image_view image_saver --ros-args -r image:=topic`     saving each image 	(there’s a lot!)
+5. 
+   ```bash
+   ros2 run image_view image_saver --ros-args -r image:=topic
+   ```
+
+saving each image 	(there’s a lot!)
 
 Make sure to cd into UMA and make a directory and cd to save images
 ## Using Roboflow:
-What is Roboflow?
+### What is Roboflow?
 We store our dataset of images on Roboflow. 
 This is where we annotate and store our images
 Using the thousands of labeled images to train our model
-## How to label:
+### How to label:
 After extracting images from the rosbags, upload to roboflow and label them by drawing bounding boxes around each object (green buoy, red tall buoy, triangle poster, dock, etc.). For the posters, only put bounding boxes around the poster, not the entire boat.
 
 Watch the video below to see a demo of uploading images to Roboflow and labeling.
