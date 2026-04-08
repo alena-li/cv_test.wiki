@@ -2,17 +2,20 @@
 
 ## What does the computer vision team do?
 
-(after ROS tutorial):
-### Extracting Images from rosbags:
-What is a rosbag?
+# CV Onboarding Tutorial
+
+**Note:** This tutorial assumes you have completed the ROS2 tutorial.
+
+## Extracting Images from rosbags:
+
+### What is a rosbag?
+
 Subscribes to ros topic (camera) and stores data
 In ros, nodes perform actions such as reading sensor data and exchange messages to each other through ros topics. 
 One topic we use a lot is /camera/image_raw which is a topic that publishes raw images from our camera
 Ros bags record and store messages that are transmitted over ros topics
 
-### How to actually run it/commands
-
-Commands: 
+## Commands
 
 **Note:** Basically each command runs in a new terminal tab (make sure to uma_attach in each one and navigate to the correct directory) 
 
@@ -34,12 +37,12 @@ Top left corner foxglove logo select “open connection”, then open
 5. `ros2 run image_view image_saver --ros-args -r image:=topic`     saving each image 	(there’s a lot!)
 
 Make sure to cd into UMA and make a directory and cd to save images
-### Using Roboflow:
+## Using Roboflow:
 What is Roboflow?
 We store our dataset of images on Roboflow. 
 This is where we annotate and store our images
 Using the thousands of labeled images to train our model
-### How to label:
+## How to label:
 After extracting images from the rosbags, upload to roboflow and label them by drawing bounding boxes around each object (green buoy, red tall buoy, triangle poster, dock, etc.). For the posters, only put bounding boxes around the poster, not the entire boat.
 
 Watch the video below to see a demo of uploading images to Roboflow and labeling.
@@ -47,6 +50,6 @@ Watch the video below to see a demo of uploading images to Roboflow and labeling
 [Roboflow Labeling Video](https://drive.google.com/file/d/1axn7RjZcRG1POotJBnYFJs519cUrzY2w/view?usp=sharing)
 
 
-### Train the model:
+## Train the model:
 [onboarding.ipynb](https://colab.research.google.com/drive/1JPA7GzkIulaGe0azZQx-_84DtW8sZ4DG?usp=sharing#scrollTo=flMFh2TkX_5K)
 ***
