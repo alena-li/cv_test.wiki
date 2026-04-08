@@ -28,26 +28,34 @@ Ros bags record and store messages that are transmitted over ros topics.
 
 1. Play the rosbag
    ```bash
-   ros2 bag play _file_name_ --loop
+   ros2 bag play file_name --loop
    ```
 
-2. Depending on your system:
+2. Depending on your system, open up a visualizer:
    * For Mac: 
       ```bash 
       ros2 run foxglove_bridge foxglove_bridge
       ```
-      - Open foxglove in a browser window
-      - In the top left corner, select the foxglove logo then “open connection” 
+      * Open foxglove in a browser window
+      * In the top left corner, select the foxglove logo then “open connection” 
 
    * For rviz users: 
       ```bash
       rviz
       ```
-3. `ros2 topic list` (look for /camera/image_raw)
-4. `ros2 run topic_tools throttle messages input_topic num_seconds output_topic`
-* Input_topic is camera/image_raw
-* num_seconds is messages per second
-* Output_topic is a new topic you create, any name eg camera/throttled_images
+      * Opens up the visualizer
+3. 
+   ```bash
+   ros2 topic list
+   ``` 
+   (look for /camera/image_raw)
+4. 
+   ```bash
+   ros2 run topic_tools throttle messages input_topic num_seconds output_topic
+   ```
+   * Input_topic is camera/image_raw
+   * num_seconds is messages per second
+   * Output_topic is a new topic you create, any name eg camera/throttled_images
 5. `ros2 run image_view image_saver --ros-args -r image:=topic`     saving each image 	(there’s a lot!)
 
 Make sure to cd into UMA and make a directory and cd to save images
