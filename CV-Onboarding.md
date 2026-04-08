@@ -20,7 +20,9 @@ Ros bags record and store messages that are transmitted over ros topics
 
 (Create a directory in UMA for bags and one for saved images: in UMA, mkdir UMABAGS, mkdir throttled_images)
 
-1. `ros2 bag play file_name --loop`
+1.```bash
+ros2 bag play file_name --loop
+```
 
 2. For Mac: `ros2 run foxglove_bridge foxglove_bridge`
 
