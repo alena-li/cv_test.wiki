@@ -27,23 +27,22 @@ Ros bags record and store messages that are transmitted over ros topics.
 (Create a directory in UMA for bags and one for saved images: in UMA, mkdir UMABAGS, mkdir throttled_images)
 
 1. Play the rosbag
-```bash
-ros2 bag play _file_name_ --loop
-```
+   ```bash
+   ros2 bag play _file_name_ --loop
+   ```
 
 2. Depending on your system:
-For Mac: 
-```bash 
-ros2 run foxglove_bridge foxglove_bridge
-```
+   * For Mac: 
+      ```bash 
+      ros2 run foxglove_bridge foxglove_bridge
+      ```
+      - Open foxglove in a browser window
+      - In the top left corner, select the foxglove logo then “open connection” 
 
-* Then open foxglove
-Top left corner foxglove logo select “open connection”, then open 
-
-For rviz users: 
-```bash
-rviz
-```
+   * For rviz users: 
+      ```bash
+      rviz
+      ```
 3. `ros2 topic list` (look for /camera/image_raw)
 4. `ros2 run topic_tools throttle messages input_topic num_seconds output_topic`
 * Input_topic is camera/image_raw
