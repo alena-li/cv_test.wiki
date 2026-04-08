@@ -27,12 +27,19 @@ Ros bags record and store messages that are transmitted over ros topics
 ros2 bag play _file_name_ --loop
 ```
 
-2. For Mac: `ros2 run foxglove_bridge foxglove_bridge`
+2. Depending on your system:
+For Mac: 
+```bash 
+ros2 run foxglove_bridge foxglove_bridge
+```
 
 * Then open foxglove
 Top left corner foxglove logo select “open connection”, then open 
 
-2. For rviz users: `rviz`
+For rviz users: 
+```bash
+rviz
+```
 3. `ros2 topic list` (look for /camera/image_raw)
 4. `ros2 run topic_tools throttle messages input_topic num_seconds output_topic`
 * Input_topic is camera/image_raw
