@@ -12,10 +12,13 @@ Last year, we worked on a file called cv_object_lidar.cpp, which builds the foun
 
 ### What is a rosbag?
 
-Subscribes to ros topic (camera) and stores data
-In ros, nodes perform actions such as reading sensor data and exchange messages to each other through ros topics. 
-One topic we use a lot is /camera/image_raw which is a topic that publishes raw images from our camera
-Ros bags record and store messages that are transmitted over ros topics
+A rosbag subscribes to a ros **topic** (camera) and stores data.
+
+In ros, **nodes** perform actions such as reading sensor data and exchanging messages to each other through ros topics. 
+
+One topic we use a lot is /camera/image_raw, which is a topic that publishes raw images from our camera.
+
+Ros bags record and store messages that are transmitted over ros topics.
 
 ## Commands
 
