@@ -1,6 +1,8 @@
 # Welcome to CV Onboarding!
 ## What does the computer vision team do?
 [CV Presentation](https://docs.google.com/presentation/d/1PnoI858CiH-izBomkXJBa71-TBWiMXfgaMWbDG1mK3Q/edit?usp=sharing)
+Last year, we worked on a file called cv_object_lidar.cpp, which builds the foundation of how the boat uses its camera and LiDAR to navigate the course by mapping objects it encounters throughout the course. For a more in-depth explanation: see this presentation [here.](https://docs.google.com/presentation/d/1yhabzgPfOlCKtUlx330wr7UQ04OYSrHy-8M8UyAyzOg/edit?usp=sharing)
+
 # CV Onboarding Tutorial
 
 **Note:** This tutorial assumes you have completed the ROS2 tutorial.
