@@ -1,4 +1,5 @@
-# What does the computer vision team do?
+# Welcome to CV Onboarding!
+## What does the computer vision team do?
 [CV Presentation](https://docs.google.com/presentation/d/1PnoI858CiH-izBomkXJBa71-TBWiMXfgaMWbDG1mK3Q/edit?usp=sharing)
 # CV Onboarding Tutorial
 
