@@ -1,8 +1,7 @@
 # Welcome to CV Onboarding!
 ## What does the computer vision team do?
-[CV Presentation](https://docs.google.com/presentation/d/1PnoI858CiH-izBomkXJBa71-TBWiMXfgaMWbDG1mK3Q/edit?usp=sharing)
 
-Last year, we worked on a file called cv_object_lidar.cpp, which builds the foundation of how the boat uses its camera and LiDAR to navigate the course by mapping objects it encounters throughout the course. For a more in-depth explanation: see this presentation [here.](https://docs.google.com/presentation/d/1yhabzgPfOlCKtUlx330wr7UQ04OYSrHy-8M8UyAyzOg/edit?usp=sharing)
+Last year, we worked on a file called cv_object_lidar.cpp, which builds the foundation of how the boat uses its camera and LiDAR to navigate the course by mapping objects it encounters throughout the course. For a more in-depth explanation: see this presentation [here](https://docs.google.com/presentation/d/1yhabzgPfOlCKtUlx330wr7UQ04OYSrHy-8M8UyAyzOg/edit?usp=sharing) and [here.](https://docs.google.com/presentation/d/1PnoI858CiH-izBomkXJBa71-TBWiMXfgaMWbDG1mK3Q/edit?usp=sharing)
 
 # CV Onboarding Tutorial
 
@@ -70,7 +69,7 @@ We store our dataset of images on Roboflow.
 This is where we annotate and store our images
 Using the thousands of labeled images to train our model
 ### How to label:
-After extracting images from the rosbags, upload to roboflow and label them by drawing bounding boxes around each object (green buoy, red tall buoy, triangle poster, dock, etc.). For the posters, only put bounding boxes around the poster, not the entire boat.
+After extracting images from the rosbags, upload to roboflow and label them by drawing bounding boxes around each object (green buoy, red tall buoy, triangle poster, dock, etc.). Make the boxes as tight as possible! For the posters, only put bounding boxes around the poster, not the entire boat.
 
 Watch the video below to see a demo of uploading images to Roboflow and labeling.
 
