@@ -1,7 +1,7 @@
 # Welcome to CV Onboarding!
 ## What does the computer vision team do?
 
-Last year, we worked on a file called cv_object_lidar.cpp, which builds the foundation of how the boat uses its camera and LiDAR to navigate the course by mapping objects it encounters throughout the course. For a more in-depth explanation: see this presentation [here](https://docs.google.com/presentation/d/1yhabzgPfOlCKtUlx330wr7UQ04OYSrHy-8M8UyAyzOg/edit?usp=sharing) and [here.](https://docs.google.com/presentation/d/1PnoI858CiH-izBomkXJBa71-TBWiMXfgaMWbDG1mK3Q/edit?usp=sharing)
+Last year, we worked on a file called cv_object_lidar.cpp, which builds the foundation of how the boat uses its camera and LiDAR to navigate the course by mapping objects it encounters throughout the course. For a more in-depth explanation: see this presentation [here](https://docs.google.com/presentation/d/1yhabzgPfOlCKtUlx330wr7UQ04OYSrHy-8M8UyAyzOg/edit?usp=sharing) and [here](https://docs.google.com/presentation/d/1PnoI858CiH-izBomkXJBa71-TBWiMXfgaMWbDG1mK3Q/edit?usp=sharing). 
 
 # CV Onboarding Tutorial
 
@@ -68,9 +68,9 @@ Make sure to cd into UMA and make a directory and cd to save images
 We store our dataset of images on Roboflow. 
 This is where we annotate and store our images, using the thousands of labeled images to train our model.
 ### How to label:
-After extracting images from the rosbags, upload to roboflow and label them by drawing bounding boxes around each object (green buoy, red tall buoy, triangle poster, dock, etc.). Make the boxes as tight as possible! For the posters, only put bounding boxes around the poster, not the entire boat.
+After extracting images from the rosbags, upload to roboflow and label them by drawing bounding boxes around each object (green buoy, red tall buoy, triangle poster, dock, etc.). Make the boxes as tight as possible! For the posters, only put bounding boxes around the poster, not the entire boat. 
 
-Watch the video below to see a demo of uploading images to Roboflow and labeling.
+Watch the video below to see a demo of uploading images to Roboflow and labeling. 
 
 [Roboflow Labeling Video](https://drive.google.com/file/d/1axn7RjZcRG1POotJBnYFJs519cUrzY2w/view?usp=sharing)
 
@@ -79,7 +79,8 @@ Watch the video below to see a demo of uploading images to Roboflow and labeling
 [onboarding.ipynb](https://colab.research.google.com/drive/1JPA7GzkIulaGe0azZQx-_84DtW8sZ4DG?usp=sharing#scrollTo=flMFh2TkX_5K)
 
 Part of our team also worked on training the model using Greatlakes, a GPU cluster (which allows many computational tasks to be run at the same time). This model used our Roboflow dataset and a YOLO11 model, which is an AI model that is designed to look at an image or video once and instantly detect, identify, and track multiple objects within it. You can read the manual for the Greatlakes Model Training [here](https://docs.google.com/document/d/1KZbHK5YB4pNow0YUUihOISeCSZUAjeR_UiYnZ1q_fLw/edit?tab=t.0).
-We are exploring the idea for traiining the model using synthetic data generatio, which will be talked about more in depth later on.
+
+We are exploring the idea for training the model using synthetic data generation, which will be talked about more in depth later on. 
 
 ## Labeling demo
 In our CV Onboarding dataset on Roboflow, we don't have any data on black buoys.
