@@ -78,11 +78,14 @@ Watch the video below to see a demo of uploading images to Roboflow and labeling
 ## Train the model:
 [onboarding.ipynb](https://colab.research.google.com/drive/1JPA7GzkIulaGe0azZQx-_84DtW8sZ4DG?usp=sharing#scrollTo=flMFh2TkX_5K)
 
+Part of our team also worked on training the model using Greatlakes, a GPU cluster (which allows many computational tasks to be run at the same time). This model used our Roboflow dataset and a YOLO11 model, which is an AI model that is designed to look at an image or video once and instantly detect, identify, and track multiple objects within it. You can read the manual for the Greatlakes Model Training [here](https://docs.google.com/document/d/1KZbHK5YB4pNow0YUUihOISeCSZUAjeR_UiYnZ1q_fLw/edit?tab=t.0).
+We are exploring the idea for traiining the model using synthetic data generatio, which will be talked about more in depth later on.
+
 ## Labeling demo
 In our CV Onboarding dataset on Roboflow, we don't have any data on black buoys.
 You will need to extract new data through the rosbags and label it. You can look at the Roboflow Labeling Video linked above on how to properly label them. 
 You can access the rosbags [here](https://www.dropbox.com/scl/fo/12mb8058xdeo0j6e67jgy/AJyrqTZEiNzl3wTNdhtyfrY?rlkey=q02oakfsmek6gqxqjxymhseee&e=2&st=ytg34ats&dl=0) through the 2024-25 or 2025-26 folder and going to Data Bags.
 
-Once you download your rosbag, refer back to the **Commands** section of this wiki in order to properly play them and save their images. When you find images with a black buoy, upload them to the Roboflow dataset and label the buoys.  
+Once you download your rosbag, refer back to the **Commands** section of this wiki in order to properly play them and save their images. When you find images with a black buoy, upload them to the Roboflow dataset and label the buoys.
 
 ***
