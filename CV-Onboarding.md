@@ -66,8 +66,7 @@ Make sure to cd into UMA and make a directory and cd to save images
 ## Using Roboflow:
 ### What is Roboflow?
 We store our dataset of images on Roboflow. 
-This is where we annotate and store our images
-Using the thousands of labeled images to train our model
+This is where we annotate and store our images, using the thousands of labeled images to train our model.
 ### How to label:
 After extracting images from the rosbags, upload to roboflow and label them by drawing bounding boxes around each object (green buoy, red tall buoy, triangle poster, dock, etc.). Make the boxes as tight as possible! For the posters, only put bounding boxes around the poster, not the entire boat.
 
