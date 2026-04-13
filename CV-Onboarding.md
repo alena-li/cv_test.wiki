@@ -6,6 +6,10 @@ Last year, we worked on a file called cv_object_lidar.cpp, which builds the foun
 
 # CV Onboarding Tutorial
 
+**_If we want to keep the aliens theme:_** Recently, aliens have begun appearing in nearby lakes and ponds! Your task is to find and apprehend them before they cause trouble. You will do this by training a model to detect aliens.
+
+![black alien](https://www.clker.com/cliparts/H/D/m/X/J/g/black-alien.svg)
+
 **Note:** This tutorial assumes you have completed the ROS2 tutorial.
 
 ## Extracting Images from rosbags:
