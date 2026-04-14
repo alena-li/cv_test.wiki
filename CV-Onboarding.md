@@ -10,6 +10,14 @@ Last year, we worked on a file called cv_object_lidar.cpp, which builds the foun
 
 ![black alien](https://www.clker.com/cliparts/H/D/m/X/J/g/black-alien.svg)
 
+Your task today:
+
+1. Extract images from rosbags
+
+2. Label Images on Roboflow
+
+3. Train and test the model
+
 **Note:** This tutorial assumes you have completed the ROS2 tutorial.
 
 ## Extracting Images from rosbags:
@@ -28,7 +36,7 @@ Ros bags record and store messages that are transmitted over ros topics.
 
 **Note:** Basically each command runs in a new terminal tab (make sure to uma_attach in each one and navigate to the correct directory) 
 
-(Create a directory in UMA for bags and one for saved images: in UMA, mkdir UMABAGS, mkdir throttled_images)
+(Create a directory in UMA for bags and one for saved images: in UMA, `mkdir UMABAGS`, `mkdir throttled_images`)
 
 1. Play the rosbag
    ```bash
