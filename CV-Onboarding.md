@@ -51,6 +51,8 @@ Previous Years/2023-24/AI/Data:
 
 **Note:** Basically each command runs in a new terminal tab (make sure to uma_attach in each one and navigate to the correct directory) 
 
+Aim to access at least two (some number) rosbags and label about five (some number) images from each one.
+
 (Create a directory in UMA for bags and one for saved images: in UMA, `mkdir UMABAGS`, `mkdir throttled_images`)
 
 1. Play the rosbag
