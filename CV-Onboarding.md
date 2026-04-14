@@ -29,7 +29,7 @@ The sections below cover:
 
 **Note:** This tutorial assumes you have completed the ROS2 tutorial.
 
-## Extracting Images from rosbags:
+## Extracting Images from rosbags
 
 ### What is a rosbag?
 
@@ -86,7 +86,7 @@ saving each image 	(there’s a lot!)
 
 Make sure to `cd UMA` and make a directory and cd into your image files folder to save images
 
-## Using Roboflow:
+## Using Roboflow
 ### What is Roboflow?
 We store our dataset of images on Roboflow. 
 This is where we annotate and store our images, using the thousands of labeled images to train our model.
@@ -98,10 +98,11 @@ Watch the video below to see a demo of uploading images to Roboflow and labeling
 [Roboflow Labeling Video](https://drive.google.com/file/d/1axn7RjZcRG1POotJBnYFJs519cUrzY2w/view?usp=sharing)
 
 
-## Train the model:
-Go to this Google Colab notebook to train the model and detect the aliens.
+## Train the model
+Go to this Google Colab notebook to train the model and detect the aliens:
 [onboarding.ipynb](https://colab.research.google.com/drive/1JPA7GzkIulaGe0azZQx-_84DtW8sZ4DG?usp=sharing#scrollTo=flMFh2TkX_5K)
 
+### Additional Information
 Part of our team also worked on training the model using Greatlakes, a GPU cluster (which allows many computational tasks to be run at the same time). This model used our Roboflow dataset and a YOLO11 model, which is an AI model that is designed to look at an image or video once and instantly detect, identify, and track multiple objects within it. You can read the manual for the Greatlakes Model Training [here](https://docs.google.com/document/d/1KZbHK5YB4pNow0YUUihOISeCSZUAjeR_UiYnZ1q_fLw/edit?tab=t.0).
 
 We are exploring the idea for training the model using synthetic data generation, which will be talked about more in depth later on. 
