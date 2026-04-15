@@ -46,9 +46,6 @@ You can access the rosbags [here](https://www.dropbox.com/scl/fo/12mb8058xdeo0j6
 * rosbag2_2025_03_08-15_28_42_0.mcap
 * rosbag2_2025_03_08-15_24_24_0.mcap
 
-Previous Years/2023-24/AI/Data:
-* _2024-02-07-21-21-45-after_qualified.bag
-
 ### Commands
 
 **Note:** Basically each command runs in a new terminal tab (make sure to uma_attach in each one and navigate to the correct directory) 
