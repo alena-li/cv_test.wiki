@@ -118,5 +118,3 @@ Go to this Google Colab notebook to train the model and detect the aliens:
 Part of our team also worked on training the model using Greatlakes, a GPU cluster (which allows many computational tasks to be run at the same time). This model used our Roboflow dataset and a YOLO11 model, which is an AI model that is designed to look at an image or video once and instantly detect, identify, and track multiple objects within it. You can read the manual for the Greatlakes Model Training [here](https://docs.google.com/document/d/1KZbHK5YB4pNow0YUUihOISeCSZUAjeR_UiYnZ1q_fLw/edit?tab=t.0).
 
 We are exploring the idea for training the model using synthetic data generation, which will be talked about more in depth later on. 
-
-***
