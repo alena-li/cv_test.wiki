@@ -81,17 +81,19 @@ Aim to access at least two (some number) rosbags and label about five (some numb
    ```bash
    ros2 run topic_tools throttle messages input_topic num_seconds output_topic
    ```
-   * Input_topic is camera/image_raw
-   * num_seconds is messages per second
-   * Output_topic is a new topic you create, any name eg camera/throttled_images
+   * `input_topic` is /camera/image_raw
+   * `num_seconds` is messages per second
+   * `output_topic` is a new topic you create, any name eg /camera/throttled_images
 5. 
    ```bash
    ros2 run image_view image_saver --ros-args -r image:=topic
    ```
+   * make sure to `cd` into your images directory before running this command
 
-saving each image 	(there’s a lot!)
+   * `topic` is the output_topic you previously created
 
-Make sure to `cd UMA` and make a directory and cd into your image files folder to save images
+   * saving each image, `^C` to stop 	(there’s a lot!) 
+
 
 ## Using Roboflow
 ### What is Roboflow?
