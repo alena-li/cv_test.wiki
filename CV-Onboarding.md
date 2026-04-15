@@ -6,9 +6,11 @@ Last year, we worked on a file called cv_object_lidar.cpp, which builds the foun
 
 # CV Onboarding Tutorial
 
-**_If we want to keep the aliens theme:_** Recently, aliens have begun appearing in nearby lakes and ponds! Your task is to find and apprehend them before they cause trouble. You will do this by training a model to detect aliens.
+**_If we want to keep the aliens theme:_** Recently, aliens have begun appearing in nearby lakes and ponds! We must find them before they cause trouble.
 
 ![black alien](https://www.clker.com/cliparts/H/D/m/X/J/g/black-alien.svg)
+
+<img width="414" height="233" alt="Screenshot 2026-04-14 at 8 39 28 PM" src="https://github.com/user-attachments/assets/aa3cddeb-2cb8-4c15-8c48-02ea6d671d1e" />
 
 ### Your task today:
 
@@ -97,7 +99,8 @@ Aim to access at least two (some number) rosbags and label about five (some numb
 
 ## Using Roboflow
 ### What is Roboflow?
-We store our dataset of images on Roboflow. 
+We store our dataset of images on Roboflow. Here is the link to our dataset: [Roboflow Dataset](https://app.roboflow.com/uma-44eqm/projects)
+
 This is where we annotate and store our images, using the thousands of labeled images to train our model.
 ### How to label:
 After extracting images from the rosbags, upload to roboflow and label them by drawing bounding boxes around each object (green buoy, red tall buoy, triangle poster, dock, etc.). Make the boxes as tight as possible! For the posters, only put bounding boxes around the poster, not the entire boat. 
