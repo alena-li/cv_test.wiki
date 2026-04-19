@@ -61,7 +61,7 @@ You can access the rosbags [here](https://www.dropbox.com/scl/fo/12mb8058xdeo0j6
 
 **Note:** Basically each command runs in a new terminal tab (make sure to uma_attach in each one and navigate to the correct directory) 
 
-Aim to access at least two (some number) rosbags and label about five (some number) images from each one.
+Aim to access at least two rosbags and label about five images from each one.
 
 (Create a directory in UMA for bags and one for saved images: in UMA, `mkdir UMABAGS`, `mkdir throttled_images`)
 
