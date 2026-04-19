@@ -48,6 +48,15 @@ You can access the rosbags [here](https://www.dropbox.com/scl/fo/12mb8058xdeo0j6
 * rosbag2_2025_03_08-15_28_42_0.mcap
 * rosbag2_2025_03_08-15_24_24_0.mcap
 
+2024-25/Data Bags/thursday-3pm (March 6th):
+* nav-thruster-flicker
+* hesitated-on-speed-return
+
+2024-25/Data Bags/friday-11am (March 7th):
+* rosbag2_2025_03_07-16_12_45_0.mcap 
+* rosbag2_2025_03_07-16_15_59_0.mcap 
+
+
 ### Commands
 
 **Note:** Basically each command runs in a new terminal tab (make sure to uma_attach in each one and navigate to the correct directory) 
